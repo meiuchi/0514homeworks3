@@ -1,0 +1,183 @@
+@charset "UTF-8";
+
+body{
+  font-family: "Hiragino Kaku Gothic ProN","ヒラギノ角ゴ ProN W3",sans-serif;
+  background-color: #F0F0F0;
+  font-size: 14px;
+}
+
+.header{
+  max-width: 100%;
+  height: 80px;
+  display: flex;
+  align-items: center;
+}
+
+.head-wrap{
+  display: flex;
+  align-items: center;
+}
+
+h1.logo{
+  margin: 0 60px 0 120px;
+}
+
+.logo img{
+  width: 100px;
+}
+
+.gnav-pc-wrap ul {
+  display: flex;
+  align-items: center;
+}
+
+.gnav-pc li {
+  margin-right: 30px;
+}
+
+.gnav-pc li a{
+  font-size: 14px;
+}
+
+.qabtn{
+  color: #FFFFFF;
+  width: 200px;
+  height: 80px;
+  background-color: black;
+  text-align: center;
+  line-height: 80px;
+  font-size: 12px;
+  margin-left: auto;
+}
+
+.mainvisual img {
+  object-fit: cover;
+  width: 100%;
+  height: 600px;
+  margin-bottom: 120px;
+}
+
+.section-inner{
+  max-width: 960px;
+  margin: 0 auto;
+
+}
+
+h2{
+  font-size: 36px;
+  letter-spacing:0.3em;
+  font-weight: lighter;
+
+}
+
+h3{
+  font-size: 14px;
+  font-weight: lighter;
+  margin-bottom: 30px;
+}
+
+hr{
+  width: 40px;
+  height: 1px;
+  margin-bottom: 60px;
+}
+
+p{
+  font-size: 14px;
+  line-height: 31px;
+}
+
+th{
+  width: 85px;
+  height: 30px;
+  text-align: left;
+  vertical-align: top;
+  font-weight: normal;
+  line-height: 2em;
+}
+
+td{
+  vertical-align: top;
+  line-height: 2em;
+}
+
+.information{
+  width: 550px;
+  height: 600px;
+  background-color:#FFFFFF;
+  padding:100px 60px;
+}
+
+.office-picture{
+  position: relative;
+}
+
+
+.office-picture img{
+  width: 550px;
+  height: 400px;
+  object-fit: cover;
+  position: absolute;
+  left: 500px;
+  bottom: 100px;
+}
+
+
+.news,.business,.about , .company {
+  margin-bottom: 110px;
+}
+
+/* レスポンシブ 900px以下*/
+@media screen and (max-width: 900px){
+
+  .head-wrap{
+    display: block;
+  }
+
+  h1.logo{
+    margin-left:15px;
+    margin-top: 20px;
+  }
+
+  .logo img{
+    width: 80px;
+  }
+  
+  .gnav-pc-wrap{
+    margin-left: 15px;
+    margin-bottom: 15px;
+  }
+
+  .qabtn{
+    display: none;
+  }
+
+  .mainvisual{
+    max-width: 100%;
+  }
+
+  /* 会社情報箇所 */
+
+  .office-picture img{
+    position: static;
+    width: 95%;
+    display: block;
+    margin: 0 auto;
+  }
+
+  .information{
+    width: 95%;
+    height: auto;
+    margin: 20px auto;
+    padding: 40px 20px;
+  }
+
+  .company-table th,td{
+    display: block;
+  }
+
+  .company-table td{
+    margin-left: 10px;
+  }
+  
+}
