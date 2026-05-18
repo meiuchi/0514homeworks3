@@ -102,7 +102,7 @@ td{
 }
 
 .information{
-  width: 550px;
+  width: 53%;
   height: 600px;
   background-color:#FFFFFF;
   padding:100px 60px;
@@ -114,11 +114,11 @@ td{
 
 
 .office-picture img{
-  width: 550px;
+  width: 53%;
   height: 400px;
   object-fit: cover;
   position: absolute;
-  left: 500px;
+  right: 0;
   bottom: 100px;
 }
 
